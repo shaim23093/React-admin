@@ -1,0 +1,25 @@
+{
+  "employees": [
+    {
+      "id": 2,
+      "prenom": "Bob Dupont",
+      "email": "bob@company.com",
+      "departement": "Marketing",
+      "salaire": 2500,
+      "actif": true,
+      "firstname": "sa",
+      "lastname": "sata",
+      "department": "Marketing",
+      "salary": 1500,
+      "active": false
+    },
+    {
+      "id": 3,
+      "prenom": "Clara Nguyen",
+      "email": "clara@company.com",
+      "departement": "RH",
+      "salaire": 2600,
+      "actif": false
+    }
+  ]
+}
